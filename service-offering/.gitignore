@@ -1,33 +1,55 @@
-HELP.md
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Package files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+# Maven (any service folder)
 target/
-.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+!/.mvn/wrapper/maven-wrapper.jar
 
-### STS ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
+# Gradle (if any service uses Gradle)
+.gradle/
+build/
 
-### IntelliJ IDEA ###
-.idea
+# Node / Frontend (if you add React/Vite later)
+node_modules/
+dist/
+
+# IDEs (root or inside sub-folders)
+.idea/
 *.iws
 *.iml
 *.ipr
-
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
-
-### VS Code ###
+out/
 .vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local secrets & environment files
+.env
+*.local
+**/application-local.properties
+**/application-secret.properties
